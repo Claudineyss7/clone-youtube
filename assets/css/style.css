@@ -1,0 +1,165 @@
+@import url(../css/global.css);
+
+
+header {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   padding: 24px;
+
+}
+
+* {
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+}
+
+#menu {
+   width: 35px;
+   height: 30px;
+}
+
+#youtube {
+   width: 90px;
+   height: 30px;
+}
+
+.search img {
+   width: 500px;
+   height: 50px;
+}
+
+.menu {
+   display: flex;
+   gap: 24px;
+}
+
+.menu img {
+   width: 35px;
+   height: 35px;
+}
+
+#profile {
+   border-radius: 50%;
+}
+
+main {
+   background: #f9f9f9;
+   width: 100%;
+   padding-top: 28px;
+   display: flex;
+}
+
+.video-player-title {
+   padding: 16px 0;
+}
+
+.video {
+   margin-left: 100px;
+   flex-direction: column;
+   display: flex;
+
+   gap: 16px;
+}
+
+.action {
+   display: flex;
+   flex-direction: row;
+   justify-content: flex-start;
+   align-items: center;
+   gap: 42px;
+}
+
+.channel {
+   display: flex;
+   flex-direction: row;
+   gap: 12px;
+}
+
+.subscribe button {
+   background: red;
+   width: 159px;
+   height: 40px;
+   border: transparent;
+   color: white;
+   border-radius: 2px;
+}
+
+.like {
+   gap: 5px;
+   display: flex;
+   flex-direction: row;
+}
+
+.dislike {
+   display: flex;
+   flex-direction: row;
+   gap: 5px;
+}
+
+.compartilha {
+   display: flex;
+   flex-direction: row;
+   gap: 5px;
+}
+
+.download {
+   display: flex;
+   flex-direction: row;
+   gap: 5px;
+}
+
+.vizualizações p {
+   color: #000000;
+   font-weight: 700;
+}
+
+.detalhes {
+   width: 520px;
+}
+
+.detalhes p {
+   color: #515151;
+   font-size: 14px;
+   font-weight: 500;
+}
+
+.lista {
+   margin-left: 50px;
+}
+
+.sugestão {
+   display: flex;
+   margin-bottom: 16px;
+
+}
+
+.thumb-infos {
+   width: 196px;
+   max-height: 90px;
+   margin-left: 16px;
+}
+
+h3 {
+   color: black;
+   font-size: 14px;
+   font-weight: 700;
+}
+
+p {
+   color: #515151;
+   font-size: 14px;
+   font-weight: 500;
+}
+
+h1 {
+   color: #000000;
+   font-size: 25px;
+   font-weight: 700;
+}
+h2 {
+   color: #000000;
+   font-size: 14px;
+   font-weight: 600;
+}
